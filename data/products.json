@@ -1,0 +1,66 @@
+{
+  "_readme": "Edit this file to update the product catalogue. Leave a field as null until the business has verified it — the website then shows a safe 'ask our team' message instead. Only put wording in approvedClaims that has been approved under Ghana FDA advertising rules. Images live in assets/images/ (square, 600x600 WebP recommended).",
+  "lastUpdated": "2026-12-10",
+  "products": [
+    {
+      "id": "golden-hypha",
+      "name": "Golden Hypha",
+      "category": "Herbal preparation",
+      "featured": true,
+      "image": "assets/images/product-golden-hypha.webp",
+      "imageAlt": "Golden Hypha product — official photo coming soon",
+      "description": "One of the herbal preparations available at Kayibue. Speak with our clinicians first — they will advise whether it is appropriate for you and how it fits alongside any medicine you already take.",
+      "approvedClaims": [],
+      "_marketedFor_UNVERIFIED_DO_NOT_PUBLISH": "Immune support and general wellness (from supplied promotional content; needs FDA-approved wording)",
+      "ingredients": null,
+      "usage": null,
+      "packSizes": null,
+      "fdaRegistration": null
+    },
+    {
+      "id": "golden-six",
+      "name": "Golden Six",
+      "category": "Herbal preparation",
+      "featured": true,
+      "image": "assets/images/product-golden-six.webp",
+      "imageAlt": "Golden Six product — official photo coming soon",
+      "description": "A Kayibue herbal preparation offered after consultation. If you live with a long-term condition, please keep taking your prescribed treatment and discuss any herbal product with your doctor and our team.",
+      "approvedClaims": [],
+      "_marketedFor_UNVERIFIED_DO_NOT_PUBLISH": "Blood sugar and kidney wellness (from supplied promotional content; must NOT be presented as a diabetes or kidney-disease treatment without authorisation and evidence)",
+      "ingredients": null,
+      "usage": null,
+      "packSizes": null,
+      "fdaRegistration": null
+    },
+    {
+      "id": "re-vive",
+      "name": "Re-Vive",
+      "category": "Herbal preparation",
+      "featured": true,
+      "image": "assets/images/product-re-vive.webp",
+      "imageAlt": "Re-Vive product — official photo coming soon",
+      "description": "A Kayibue herbal preparation available after consultation with our team, who will explain how and when it may be used.",
+      "approvedClaims": [],
+      "_marketedFor_UNVERIFIED_DO_NOT_PUBLISH": "Stamina and vitality (from supplied promotional content; confirm packaging, ingredients and approved claims)",
+      "ingredients": null,
+      "usage": null,
+      "packSizes": null,
+      "fdaRegistration": null
+    },
+    {
+      "id": "gg-detox",
+      "name": "Kayibue G&G Detox",
+      "category": "Cold-pressed juice",
+      "featured": false,
+      "image": "assets/images/product-gg-detox.webp",
+      "imageAlt": "Bottles and a jug of Kayibue G&G Detox with the Kayibue label",
+      "description": "A cold-pressed juice blend produced under the Kayibue name, available in bottles and in larger containers for bulk orders. Ask our team whether it is suitable for you, especially if you are pregnant, breastfeeding or taking medication.",
+      "approvedClaims": [],
+      "_marketedFor_UNVERIFIED_DO_NOT_PUBLISH": "In-clinic banner lists: detoxification, cleanser, energy, longevity",
+      "ingredients": null,
+      "usage": null,
+      "packSizes": null,
+      "fdaRegistration": null
+    }
+  ]
+}

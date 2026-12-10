@@ -1,0 +1,16 @@
+{
+  "name": "kayibue-hospital-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official website of Kayibue Herbal and Alternative Hospital, Accra (static site for GitHub Pages).",
+  "scripts": {
+    "build:css": "cleancss -O1 -o assets/css/style.min.css assets/css/style.css",
+    "build:js": "terser assets/js/main.js -c -m -o assets/js/main.min.js",
+    "build": "npm run build:css && npm run build:js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "terser": "^5.31.0"
+  }
+}
