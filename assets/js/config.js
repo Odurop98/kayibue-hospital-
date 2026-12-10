@@ -9,7 +9,7 @@ window.KAYIBUE_CONFIG = {
    * While this is empty the site will NOT pretend to send anything: it tells visitors the
    * online form isn't connected yet and offers WhatsApp / email instead.
    */
-  formEndpoint: "https://formspree.io/f/mnpvjgwv",
+  formEndpoint: "https://formspree.io/f/maejqraq", 
 
   /* WhatsApp number in international format, digits only (no + or spaces).
      VERIFY: confirm this number is active on WhatsApp. */
