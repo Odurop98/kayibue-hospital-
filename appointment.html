@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book an Appointment | Kayibue Herbal and Alternative Hospital</title>
-<meta name="description" content="Send an appointment enquiry to Kayibue Herbal and Alternative Hospital, Abossey Okai, Accra. Our team will call you to confirm a date and time.">
+<title>Book an Appointment or Online Consultation | Kayibue Herbal and Alternative Hospital</title>
+<meta name="description" content="Book an in-person visit or a paid online consultation on Google Meet with Kayibue Herbal and Alternative Hospital, Abossey Okai, Accra. Pay securely with Mobile Money or card via Paystack.">
 <link rel="canonical" href="https://YOUR-DOMAIN.example/appointment.html">
 <meta name="theme-color" content="#145C38">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kayibue Herbal and Alternative Hospital">
-<meta property="og:title" content="Book an Appointment | Kayibue Herbal and Alternative Hospital">
-<meta property="og:description" content="Send an appointment enquiry to Kayibue Herbal and Alternative Hospital, Abossey Okai, Accra. Our team will call you to confirm a date and time.">
+<meta property="og:title" content="Book an Appointment or Online Consultation | Kayibue Herbal and Alternative Hospital">
+<meta property="og:description" content="Book an in-person visit or a paid online consultation on Google Meet with Kayibue Herbal and Alternative Hospital, Abossey Okai, Accra. Pay securely with Mobile Money or card via Paystack.">
 <meta property="og:url" content="https://YOUR-DOMAIN.example/appointment.html">
 <meta property="og:image" content="https://YOUR-DOMAIN.example/assets/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -19,8 +19,8 @@
 <meta property="og:locale" content="en_GH">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@kayibuehospital">
-<meta name="twitter:title" content="Book an Appointment | Kayibue Herbal and Alternative Hospital">
-<meta name="twitter:description" content="Send an appointment enquiry to Kayibue Herbal and Alternative Hospital, Abossey Okai, Accra. Our team will call you to confirm a date and time.">
+<meta name="twitter:title" content="Book an Appointment or Online Consultation | Kayibue Herbal and Alternative Hospital">
+<meta name="twitter:description" content="Book an in-person visit or a paid online consultation on Google Meet with Kayibue Herbal and Alternative Hospital, Abossey Okai, Accra. Pay securely with Mobile Money or card via Paystack.">
 <meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/images/og-image.jpg">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
 <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
 <link rel="stylesheet" href="assets/css/style.min.css?v=20261210">
+<link rel="stylesheet" href="assets/css/online-booking.css?v=20261213">
 </head>
 <body data-base="">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -72,7 +73,7 @@
   <div class="container">
     <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Book an Appointment</li></ol></nav>
     <h1 class="mb-3">Book an Appointment</h1>
-    <p class="mb-0">Send us an appointment enquiry and our team will contact you to confirm a date and time.</p>
+    <p class="mb-0">Visit us in Abossey Okai, or see our team from anywhere in an online consultation on Google Meet.</p>
   </div>
 </section>
 
@@ -81,9 +82,28 @@
     <div class="row gy-5 gx-lg-5">
       <div class="col-lg-7">
         <div class="form-panel reveal">
-          <h2 class="h3 mb-1">Appointment enquiry</h2>
-          <p class="text-muted-k mb-4">All fields are required unless marked optional.</p>
+          <h2 class="h3 mb-1">Book your appointment</h2>
+          <p class="text-muted-k mb-4">Choose how you would like to see us. All fields are required unless marked optional.</p>
           <form class="needs-validation" data-enquiry-form novalidate id="appt-form" aria-describedby="appt-privacy">
+  <fieldset class="mode-picker mb-4">
+    <legend class="form-label mb-2">How would you like to see us?</legend>
+    <div class="row g-3">
+      <div class="col-sm-6">
+        <input class="mode-input" type="radio" name="visit_type" id="mode-inperson" value="in-person" checked>
+        <label class="mode-card" for="mode-inperson">
+          <span class="mode-ico"><i class="bi bi-hospital" aria-hidden="true"></i></span>
+          <span><strong>In-person visit</strong><span class="d-block small text-muted-k">At our Abossey Okai facility. Send an enquiry; we call to confirm.</span></span>
+        </label>
+      </div>
+      <div class="col-sm-6">
+        <input class="mode-input" type="radio" name="visit_type" id="mode-online" value="online">
+        <label class="mode-card" for="mode-online">
+          <span class="mode-ico"><i class="bi bi-camera-video" aria-hidden="true"></i></span>
+          <span><strong>Online on Google Meet</strong><span class="d-block small text-muted-k">From GH₵300. Pay first; your Meet link is sent after payment.</span></span>
+        </label>
+      </div>
+    </div>
+  </fieldset>
   <div class="row g-3">
     <div class="col-md-6">
       <label class="form-label" for="appt-name">Full name</label>
@@ -96,16 +116,52 @@
       <div class="invalid-feedback">Please enter a valid phone number (at least 9 digits).</div>
     </div>
     <div class="col-md-6">
-      <label class="form-label" for="appt-email">Email address <span class="opt">(optional)</span></label>
+      <label class="form-label" for="appt-email">Email address <span class="opt" id="email-opt">(optional)</span></label>
       <input class="form-control" id="appt-email" name="email" type="email" autocomplete="email" maxlength="120">
-      <div class="invalid-feedback">Please enter a valid email address, or leave this blank.</div>
+      <div class="invalid-feedback" id="email-feedback">Please enter a valid email address, or leave this blank.</div>
+      <div class="form-text online-only" hidden>Your Google Meet link and receipt will be sent to this address.</div>
     </div>
     <div class="col-md-6">
       <label class="form-label" for="appt-date">Preferred date</label>
       <input class="form-control" id="appt-date" name="date" type="date" required>
-      <div class="invalid-feedback">Please choose today or a future date.</div>
+      <div class="invalid-feedback" id="date-feedback">Please choose today or a future date.</div>
     </div>
-    <div class="col-12">
+    <div class="col-md-6 online-only" hidden>
+      <label class="form-label" for="appt-time">Preferred start time</label>
+      <select class="form-select" id="appt-time" name="time" disabled>
+        <option value="">Choose a time…</option>
+      </select>
+      <div class="invalid-feedback">Please choose a start time.</div>
+    </div>
+    <div class="col-md-6 online-only" hidden>
+      <label class="form-label" for="appt-duration">Session length</label>
+      <select class="form-select" id="appt-duration" name="duration" disabled>
+        <option value="">Choose a length…</option>
+      </select>
+      <div class="invalid-feedback">Please choose how long you would like.</div>
+    </div>
+    <div class="col-12 online-only" hidden>
+      <label class="form-label" for="appt-topic">Type of online consultation</label>
+      <select class="form-select" id="appt-topic" name="topic" disabled>
+        <option value="">Choose one…</option>
+        <option value="General consultation">General consultation</option>
+        <option value="Follow-up consultation">Follow-up consultation</option>
+        <option value="Counselling">Counselling</option>
+        <option value="Herbal product advice">Herbal product advice</option>
+        <option value="Wellness &amp; lifestyle advice">Wellness &amp; lifestyle advice</option>
+      </select>
+      <div class="invalid-feedback">Please choose the type of consultation.</div>
+    </div>
+    <div class="col-12 online-only" hidden>
+      <div class="fee-summary" aria-live="polite">
+        <div>
+          <span class="fee-label">Consultation fee</span>
+          <span class="fee-detail" id="fee-detail">Choose a session length to see the fee</span>
+        </div>
+        <span class="fee-amount" id="fee-amount">GH₵ —</span>
+      </div>
+    </div>
+    <div class="col-12 inperson-only">
       <label class="form-label" for="appt-service">Preferred service</label>
       <select class="form-select" id="appt-service" name="service" required>
         <option value="">Choose a service…</option>
@@ -124,6 +180,22 @@
     </div>
     <div class="hp-field" aria-hidden="true"><label for="appt-gotcha">Leave this field empty</label><input id="appt-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
     <input type="hidden" name="_subject" value="New appointment enquiry — Kayibue website">
+    <div class="col-12 online-only" hidden>
+      <div class="online-terms" data-verify="Draft online consultation terms — owner to confirm rescheduling and refund policy">
+        <p class="small fw-semibold mb-2"><i class="bi bi-info-circle" aria-hidden="true"></i> Before you pay</p>
+        <ul class="small mb-3">
+          <li>Your payment requests the time you chose. We confirm the final time and send your Google Meet link by email (and WhatsApp) <strong>only after payment is received</strong>.</li>
+          <li>If we can't hold your chosen time, we will offer another time or a full refund.</li>
+          <li>Need to change your time? Contact us at least 24 hours before your session to reschedule at no charge.</li>
+          <li>Online consultations are not for emergencies. Some concerns need an in-person examination, laboratory test or scan, and we may ask you to visit.</li>
+        </ul>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="appt-terms" name="terms" value="accepted" disabled>
+          <label class="form-check-label small" for="appt-terms">I have read and accept these online consultation terms.</label>
+          <div class="invalid-feedback">Please accept the terms to continue.</div>
+        </div>
+      </div>
+    </div>
     <div class="col-12">
       <div class="form-check">
         <input class="form-check-input" type="checkbox" id="appt-consent" name="consent" value="yes" required>
@@ -132,8 +204,8 @@
       </div>
     </div>
     <div class="col-12 d-flex flex-wrap align-items-center gap-3">
-      <button class="btn btn-k btn-lg" type="submit"><i class="bi bi-send" aria-hidden="true"></i> Send enquiry</button>
-      <span class="small text-muted-k" id="appt-privacy"><i class="bi bi-shield-lock" aria-hidden="true"></i> We only use your details to respond to you.</span>
+      <button class="btn btn-k btn-lg" type="submit" id="appt-submit"><i class="bi bi-send" aria-hidden="true"></i> Send enquiry</button>
+      <span class="small text-muted-k" id="appt-privacy"><i class="bi bi-shield-lock" aria-hidden="true"></i> We only use your details to respond to you.<span class="online-only" hidden> Payments are processed securely by Paystack.</span></span>
     </div>
   </div>
 </form>
@@ -145,11 +217,27 @@
         <div class="emergency mb-4 reveal" role="note"><strong><i class="bi bi-exclamation-octagon-fill" aria-hidden="true"></i> Not for emergencies.</strong> If you or someone else needs urgent help, call <a href="tel:112">112</a> or go to the nearest emergency unit.</div>
         <div class="k-card h-auto mb-4 reveal">
           <h2 class="h4 mb-3">What happens next?</h2>
-          <ol class="ps-3 text-muted-k mb-0">
+          <ol class="ps-3 text-muted-k mb-0 inperson-only">
             <li class="mb-2">We receive your enquiry.</li>
             <li class="mb-2">A member of our team calls you to confirm a suitable date and time.</li>
             <li>Your appointment is confirmed only once we have spoken with you.</li>
           </ol>
+          <ol class="ps-3 text-muted-k mb-0 online-only" hidden>
+            <li class="mb-2">Choose your date, time and session length.</li>
+            <li class="mb-2">Pay securely with Mobile Money or card through Paystack.</li>
+            <li class="mb-2">We confirm your time and email your Google Meet link (also by WhatsApp).</li>
+            <li>At your appointment time, open the link on your phone or computer. No app download is needed on a computer.</li>
+          </ol>
+        </div>
+        <div class="k-card h-auto mb-4 reveal">
+          <h2 class="h4 mb-3"><i class="bi bi-camera-video text-forest" aria-hidden="true"></i> Online consultation fees</h2>
+          <table class="table table-borderless hours-table mb-2">
+            <tbody>
+              <tr><td>30 – 45 minutes</td><td>GH₵300</td></tr>
+              <tr><td>1 hr – 1 hr 30 min</td><td>GH₵400</td></tr>
+            </tbody>
+          </table>
+          <p class="small text-muted-k mb-0">Pay with Mobile Money (MTN, Telecel, AirtelTigo) or card. In-person enquiries are free to send.</p>
         </div>
         <div class="k-card h-auto mb-4 reveal">
           <h2 class="h4 mb-3">Prefer to call?</h2>
@@ -227,5 +315,7 @@
 <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
 <script src="assets/js/config.js?v=20261210" defer></script>
 <script src="assets/js/main.min.js?v=20261210" defer></script>
+<script src="assets/js/booking-config.js?v=20261213" defer></script>
+<script src="assets/js/online-booking.js?v=20261213" defer></script>
 </body>
 </html>
