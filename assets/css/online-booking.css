@@ -1,0 +1,20 @@
+/* Online consultation (Google Meet + Paystack) — appointment page only */
+.mode-picker{border:0;padding:0;margin:0;min-width:0}
+.mode-input{position:absolute;opacity:0;pointer-events:none}
+.mode-card{display:flex;gap:.9rem;align-items:flex-start;height:100%;padding:1rem 1.1rem;border:2px solid var(--k-line);border-radius:16px;background:#FBFCFA;cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s;position:relative}
+.mode-card:hover{border-color:var(--k-leaf)}
+.mode-card strong{font-family:"Poppins",sans-serif;color:var(--k-darkest);display:block;font-size:1rem}
+.mode-ico{width:44px;height:44px;flex:0 0 44px;border-radius:12px;display:grid;place-items:center;background:var(--k-leaf-soft);color:var(--k-forest);font-size:1.25rem}
+.mode-input:checked + .mode-card{border-color:var(--k-forest);background:#fff;box-shadow:0 0 0 4px rgba(138,191,69,.25)}
+.mode-input:checked + .mode-card .mode-ico{background:var(--k-forest);color:#fff}
+.mode-input:checked + .mode-card::after{content:"\F26A";font-family:"bootstrap-icons";position:absolute;top:.6rem;right:.75rem;color:var(--k-forest);font-size:1.15rem}
+.mode-input:focus-visible + .mode-card{outline:3px solid var(--k-leaf);outline-offset:3px}
+.fee-summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem;border-radius:16px;background:linear-gradient(115deg,var(--k-darkest),var(--k-forest));color:#fff}
+.fee-label{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#D4EDB3;font-weight:600}
+.fee-detail{display:block;font-size:.92rem;color:rgba(255,255,255,.88)}
+.fee-amount{font-family:"Poppins",sans-serif;font-weight:700;font-size:1.75rem;white-space:nowrap}
+.online-terms{background:var(--k-bg);border:1px solid var(--k-line);border-radius:14px;padding:1rem 1.15rem}
+.online-terms ul{padding-left:1.1rem;color:var(--k-muted)}
+.online-terms li{margin-bottom:.35rem}
+.pay-ref{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#fff;border:1px dashed var(--k-forest);border-radius:8px;padding:.15rem .5rem;font-weight:600;color:var(--k-darkest)}
+[hidden]{display:none!important}
